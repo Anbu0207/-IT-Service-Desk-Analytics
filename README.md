@@ -25,14 +25,6 @@ An interactive, five-page Power BI dashboard built to analyze IT service desk op
 - Agent productivity and department-wise performance analysis.
 - Slicers, filters, and page navigation for exploring the report.
 
-## Project File
-
-Open `IT-Service-Desk-Analytics.pbix` using **Power BI Desktop** to explore the report and its data model.
-
-## Screenshots
-
-Add dashboard screenshots to the `screenshots/` folder and embed them here. Before publishing screenshots or the PBIX file publicly, make sure they do not expose confidential, personal, or restricted data.
-
 ## How to View
 
 1. Download the `.pbix` file from this repository.
